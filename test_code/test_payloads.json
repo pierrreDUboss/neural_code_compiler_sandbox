@@ -1,0 +1,10 @@
+[
+  {
+    "language": "python",
+    "code": "print('Hello, AI Compiler!')"
+  },
+  {
+    "language": "javascript",
+    "code": "console.log('Hello from JS!')"
+  }
+]
